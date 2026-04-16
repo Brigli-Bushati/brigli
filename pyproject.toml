@@ -2,12 +2,12 @@
 name = "brigli"
 version = "0.1.0"
 description = "Fast, beautiful EDA and ML statistics for Python developers"
-authors = ["Your Name <your@email.com>"]
+authors = ["Brigli Bushati <bushatibrigli@gmail.com>"]
 license = "MIT"
 readme = "README.md"
-homepage = "https://github.com/yourusername/brigli"
-repository = "https://github.com/yourusername/brigli"
-documentation = "https://github.com/yourusername/brigli#readme"
+homepage = "https://github.com/Brigli-Bushati/brigli"
+repository = "https://github.com/Brigli-Bushati/brigli"
+documentation = "https://github.com/Brigli-Bushati/brigli#readme"
 keywords = ["machine learning", "data analysis", "visualization", "EDA", "statistics"]
 classifiers = [
     "Development Status :: 3 - Alpha",
